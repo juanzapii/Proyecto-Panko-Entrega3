@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panko</title>
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body>
+    <header>
+      <figure>
+        <a href="../index.html">
+          <img
+            src="../assets/icons/panko-icon2.png"
+            alt="Logo-Panko"
+            class="logo-panko"
+          />
+        </a>
+      </figure>
+
+      <nav>
+        <ul>
+          <li>
+            <a href="../index.html" class="nav-bar1">Inicio</a>
+          </li>
+
+          <li>
+            <a href="./menu.html" class="nav-bar1">Menú</a>
+          </li>
+
+          <li>
+            <a href="./nosotros.html" class="nav-bar1">Sobre Nosotros</a>
+          </li>
+
+          <li>
+            <a href="./opiniones.html" class="nav-bar1">Reseñas</a>
+          </li>
+
+          <li>
+            <a href="#" class="nav-bar1">Contacto</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main-index">
+      <h1 class="titulo">Vení a Panko o escribinos</h1>
+
+      <figure class="img-nosotros">
+        <img
+          src="../assets/img/img-comiendo-combo.jpeg"
+          alt="Mujer comiendo el combo del mediodia"
+        />
+      </figure>
+      <section class="bloque-form bloque-contacto">
+        <h2>Dejanos tu información a continuación:</h2>
+
+        <form class="form-resena" action="#" method="get">
+          <div class="form-resena">
+            <label for="nombre-contacto">Nombre:</label>
+            <input
+              type="text"
+              name="nombre"
+              placeholder="Ej. Emilio Rodriguez"
+              required
+            />
+
+            <label for="email-contacto">Email:</label>
+            <input
+              type="email"
+              name="email"
+              id=""
+              placeholder="Ej. pankocontacto@gmail.com"
+              required
+            />
+
+            <label for="tel-contacto">Número de Telefono:</label>
+            <input
+              type="tel"
+              name="tel-contacto"
+              id=""
+              name="telefono"
+              placeholder="Ej. 11234567890"
+              required
+              inputmode="numeric"
+              pattern="[0-9]+"
+            />
+          </div>
+
+          <div class="form-resena">
+            <label for="motivo-contacto">Motivo de contacto:</label>
+            <select name="motivo" id="" required>
+              <option value="" selected disabled>Elegi un motivo</option>
+              <option value="general">Consulta general / Horarios</option>
+              <option value="promos">
+                Promos y menú (Mediodia / 2x1 Nocturno)
+              </option>
+              <option value="grupos">Pedidos grandes o para grupos</option>
+              <option value="eventos">Eventos o propuestas comerciales</option>
+              <option value="otro">Otro motivo</option>
+            </select>
+          </div>
+
+          <div class="form-resena">
+            <label for="mensaje-contacto">Tu mensaje:</label>
+            <textarea
+              name="mensaje-contacto"
+              id=""
+              rows="4"
+              placeholder="Contanos en qué te podemos ayudar, horarios o consultas..."
+              required
+              minlength="20"
+            >
+            </textarea>
+          </div>
+          <button class="boton-enviar" type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Nuestras Redes Sociales.</p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://www.instagram.com">
+            <img
+              src="../assets/icons/logo-instagram.png"
+              alt="Logo-Instagram"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.tiktok.com/es/">
+            <img
+              src="../assets/icons/logo-tiktok.png"
+              alt="Logo-TikTok"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+        <li>
+          <a target="_blank" href="https://web.whatsapp.com">
+            <img
+              src="../assets/icons/logo-whatsapp.png"
+              alt="Logo-Whatsapp"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+      </ul>
+
+      <p>© Copyright 2026 Panko. Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>

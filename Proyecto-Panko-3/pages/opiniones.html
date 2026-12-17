@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panko</title>
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body>
+    <header>
+      <figure>
+        <a href="../index.html">
+          <img
+            src="../assets/icons/panko-icon2.png"
+            alt="Logo-Panko"
+            class="logo-panko"
+          />
+        </a>
+      </figure>
+
+      <nav>
+        <ul>
+          <li>
+            <a href="../index.html" class="nav-bar1">Inicio</a>
+          </li>
+
+          <li>
+            <a href="./menu.html" class="nav-bar1">Menú</a>
+          </li>
+
+          <li>
+            <a href="./nosotros.html" class="nav-bar1">Sobre Nosotros</a>
+          </li>
+
+          <li>
+            <a href="#" class="nav-bar1">Reseñas</a>
+          </li>
+
+          <li>
+            <a href="./contacto.html" class="nav-bar1">Contacto</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main-index">
+      <h1 class="titulo">Lo que dice la gente de Panko</h1>
+
+      <h2>Sumá tu opinión sobre Panko</h2>
+
+      <p>
+        Lucas G.: "¡Los mejores panchos de la ciudad! El Crunchy Bacon es una
+        locura."
+      </p>
+      <p>
+        Sofía M.: "Excelente calidad y los ingredientes súper frescos.
+        Recomiendo el Green Dog."
+      </p>
+
+      <section class="bloque-form">
+        <h3>Dejanos tu reseña</h3>
+
+        <form class="form-resena" action="#" method="get">
+          <div class="form-resena">
+            <label for="nombre-resena">¿Cómo te llamas?</label>
+            <input
+              type="text"
+              name="nombre"
+              placeholder="Tu nombre o apodo"
+              required
+            />
+          </div>
+
+          <div class="form-resena">
+            <label for="pedido-resena">Tu pedido:</label>
+            <select name="pedido" required>
+              <option value="" selected disabled>Elige una opcion</option>
+              <option value="noche">Promo 2x1 Noche</option>
+              <option value="mediodia">Promo mediodia</option>
+              <option value="panko-clasico">El Panko Clasico</option>
+              <option value="panko-bacon">El Crunchy Bacon</option>
+              <option value="panko-porteno">El Porteño</option>
+              <option value="panko-veggie">Green Dog</option>
+            </select>
+          </div>
+
+          <div class="form-resena">
+            <label for="comentario-resena">Dejanos tu comentario:</label>
+            <textarea
+              name="comentario-resena"
+              rows="4"
+              placeholder="Contanos tu experiencia..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-resena">
+            <label for="puntaje">Puntualo:</label>
+            <select name="puntaje" required>
+              <option value="" selected disabled>0/5</option>
+              <option value="1-estrella">1/5</option>
+              <option value="2-estrella">2/5</option>
+              <option value="3-estrella">3/5</option>
+              <option value="4-estrella">4/5</option>
+              <option value="5-estrella">5/5</option>
+            </select>
+          </div>
+
+          <button class="boton-enviar" type="submit">Enviar comentario</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Nuestras Redes Sociales.</p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://www.instagram.com">
+            <img
+              src="../assets/icons/logo-instagram.png"
+              alt="Logo-Instagram"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.tiktok.com/es/">
+            <img
+              src="../assets/icons/logo-tiktok.png"
+              alt="Logo-TikTok"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+        <li>
+          <a target="_blank" href="https://web.whatsapp.com">
+            <img
+              src="../assets/icons/logo-whatsapp.png"
+              alt="Logo-Whatsapp"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+      </ul>
+
+      <p>© Copyright 2026 Panko. Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>
